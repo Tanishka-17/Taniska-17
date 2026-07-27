@@ -27,5 +27,5 @@
    [FEATURED PROJECTS]
    ├── 📁 RFID-Attendance-System  --> Smart IoT attendance monitor (ESP8266 + RTC)
    ├── 📁 Visual-Novel-Engine     --> Interactive Streamlit game engine (JSON-driven)
-   ├── 📁 GenAI-LangChain-Bot     --> Autonomous chatbot deployed on Hugging Face
-   └── 📁 Drone-Society-Projects  --> Avionics software & UI design
+   └──📁 GenAI-LangChain-Bot     --> Autonomous chatbot deployed on Hugging Face
+   
