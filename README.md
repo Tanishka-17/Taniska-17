@@ -1,13 +1,11 @@
-<!-- Vibrant Waving Header -->
+<!-- Header Banner -->
 <div align="center">
-  <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=180&section=header&text=TANISHKA%20JHA&fontSize=42&fontColor=ffffff&animation=twinkling](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=180&section=header&text=TANISHKA%20JHA&fontSize=42&fontColor=ffffff&animation=twinkling)" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=180&section=header&text=TANISHKA%20JHA&fontSize=42&fontColor=ffffff&animation=twinkling" width="100%" />
 </div>
 
-<!-- Colorful Terminal Typing -->
+<!-- Fixed Typing Animation -->
 <div align="center">
-  <a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-    <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFFF&center=true&vCenter=true&width=600&lines=System.init(%22Tanishka%22)...;ECE+%2B+AI%2FML+%40+NSUT;Welcome+to+my+terminal](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFFF&center=true&vCenter=true&width=600&lines=System.init(%22Tanishka%22)...;ECE+%2B+AI%2FML+%40+NSUT;Welcome+to+my+terminal)!" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFFF&center=true&vCenter=true&width=600&lines=System.init(Tanishka)...;ECE+%2B+AI%2FML+%40+NSUT;Welcome+to+my+terminal!" alt="Typing SVG" />
 </div>
 
 <br />
